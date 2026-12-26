@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/merchants/2
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"ABC Corporation\",\r
+
+    \    \"email\": \"admin@abc.com\",\r
+
+    \    \"status\": \"active\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_0rn7}}"
+order: 1000

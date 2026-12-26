@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/subscriptions/6
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"end_date\":\"2027-01-15\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_147p}}"
+order: 17000

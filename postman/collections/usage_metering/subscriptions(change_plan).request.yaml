@@ -1,0 +1,12 @@
+$kind: http-request
+description: ""
+url: http://127.0.0.1:8000/api/subscriptions/5
+method: PUT
+body:
+  type: json
+  content: "{\r\n  \"plan_id\": 2\r\n}"
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_0q1y}}"
+order: 23000

@@ -1,0 +1,20 @@
+$kind: http-request
+description: ""
+url: http://127.0.0.1:8000/api/merchants
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"ABC Corp\",\r
+
+    \    \"email\": \"admin@abccorp.com\",\r
+
+    \    \"status\": \"active\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_147p}}"
+order: 4000

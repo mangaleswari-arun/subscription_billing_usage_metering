@@ -1,0 +1,26 @@
+$kind: http-request
+description: ""
+url: http://127.0.0.1:8000/api/plans/6
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"merchant_id\": 1,\r
+
+    \    \"name\": \"Business\",\r
+
+    \    \"base_price\": 50000,\r
+
+    \    \"billing_cycle\": \"yearly\",\r
+
+    \    \"included_units\": 10000000,\r
+
+    \    \"overage_rate\": 0.15\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_147p}}"
+order: 13000

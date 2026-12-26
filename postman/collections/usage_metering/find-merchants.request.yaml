@@ -1,0 +1,9 @@
+$kind: http-request
+description: ""
+url: http://127.0.0.1:8000/api/merchants/2
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_0rn7}}"
+order: 2000

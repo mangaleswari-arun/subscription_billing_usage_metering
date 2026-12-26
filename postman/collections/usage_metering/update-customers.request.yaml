@@ -1,0 +1,21 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/customers/6
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"merchant_id\": 2,\r
+
+    \    \"name\": \"Delta group\",\r
+
+    \    \"email\": \"admin@deltagroup.com\",\r
+
+    \    \"status\": \"active\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_147p}}"
+order: 8000

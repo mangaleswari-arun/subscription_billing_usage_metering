@@ -1,0 +1,27 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/usage
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"merchant_id\": 1,\r
+
+    \    \"customer_id\": 1,\r
+
+    \    \"subscription_id\": 1,\r
+
+    \    \"event_id\": \"EVT1004\",\r
+
+    \    \"event_type\": \"sms\",\r
+
+    \    \"quantity\": 1000,\r
+
+    \    \"occurred_at\": \"2026-12-25 10:00:00\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{auth_secret_147p}}"
+order: 20000
